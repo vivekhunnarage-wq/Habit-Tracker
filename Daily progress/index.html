@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Discipline - My Personal Growth Diary</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>Discipline</h1>
+            <p>My Personal Growth Diary</p>
+        </header>
+
+        <!-- Welcome -->
+        <section class="welcome">
+            <h2>Welcome Back!</h2>
+            <p>Every day is a new opportunity to grow.</p>
+            <p id="current-date"></p>
+        </section>
+
+        <!-- Habit Tracker -->
+        <section class="habit-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Daily Habits</h2>
+                    <p>Build discipline, one day at a time.</p>
+                </div>
+                <span id="habit-count">0 / 5</span>
+            </div>
+
+            <div id="habits-list"></div>
+
+            <!-- Completion Progress -->
+            <div class="progress-section">
+
+                <div class="progress-info">
+                    <span>Today's Progress</span>
+                    <strong id="completion-percentage">0%</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progress-fill"></div>
+                </div>
+
+                <div id="performance-rating" class="rating needs">
+                    Needs Improvement
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Streak Information -->
+        <section class="streak-section">
+
+            <div class="streak-card">
+                <h3>Current Streak</h3>
+                <p><span id="current-streak">0</span> days</p>
+            </div>
+
+            <div class="streak-card">
+                <h3>Longest Streak</h3>
+                <p><span id="longest-streak">0</span> days</p>
+            </div>
+
+        </section>
+
+        <!-- Monthly Calendar -->
+        <section class="calendar-section">
+
+            <div class="calendar-heading">
+                <h2>Growth Calendar</h2>
+
+                <div class="calendar-controls">
+                    <button type="button" id="prev-month" aria-label="Previous month">
+                        &#10094;
+                    </button>
+
+                    <h3 id="month-year"></h3>
+
+                    <button type="button" id="next-month" aria-label="Next month">
+                        &#10095;
+                    </button>
+                </div>
+            </div>
+
+            <div class="calendar-legend">
+                <span><i class="legend-dot excellent"></i> Excellent</span>
+                <span><i class="legend-dot good"></i> Good</span>
+                <span><i class="legend-dot average"></i> Average</span>
+                <span><i class="legend-dot needs"></i> Needs Improvement</span>
+            </div>
+
+            <div class="calendar-grid" id="calendar-grid">
+
+                <div class="weekday">Sun</div>
+                <div class="weekday">Mon</div>
+                <div class="weekday">Tue</div>
+                <div class="weekday">Wed</div>
+                <div class="weekday">Thu</div>
+                <div class="weekday">Fri</div>
+                <div class="weekday">Sat</div>
+
+            </div>
+
+            <div id="selected-day-details" class="selected-day-details">
+                Select a previous date to view your completed habits.
+            </div>
+
+        </section>
+
+        <!-- Diary Writing Section -->
+        <section class="diary-section">
+
+            <h2>Dear Diary,</h2>
+
+            <form id="diary-form">
+
+                <label for="diary-title">Today's Title</label>
+
+                <input
+                    type="text"
+                    id="diary-title"
+                    placeholder="Give your day a title..."
+                    required
+                >
+
+                <label for="diary-entry">Write About Your Day</label>
+
+                <textarea
+                    id="diary-entry"
+                    placeholder="Write everything about your day here..."
+                    rows="12"
+                    required
+                ></textarea>
+
+                <button type="submit">Save My Entry</button>
+
+            </form>
+
+            <p id="save-message" role="status"></p>
+
+        </section>
+
+        <!-- Previous Diary Entries -->
+        <section class="previous-entries">
+
+            <h2>My Previous Entries</h2>
+
+            <div id="entries-list">
+                <p>Your previous diary entries will appear here.</p>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>One Day at a Time. One Step at a Time.</p>
+            <p>DISCIPLINE © 2026</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
